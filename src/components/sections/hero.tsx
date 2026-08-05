@@ -18,6 +18,39 @@ import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
 
+const PROFILE_EMOJIS = [
+  {
+    emoji: "🏎️",
+    label: "Formula 1 car",
+    className:
+      "right-[8%] top-[24%] size-[3.75rem] text-3xl delay-75 group-hover:translate-x-1 group-hover:-translate-y-2 lg:size-[4.25rem] lg:text-4xl",
+  },
+  {
+    emoji: "🏂",
+    label: "Snowboard",
+    className:
+      "left-[8%] top-[27%] size-[3.5rem] text-3xl delay-150 group-hover:-translate-x-1 group-hover:-translate-y-2 lg:size-16 lg:text-4xl",
+  },
+  {
+    emoji: "📚",
+    label: "Books",
+    className:
+      "right-[14%] bottom-[13%] size-[3.75rem] text-3xl delay-200 group-hover:translate-x-2 group-hover:translate-y-1 lg:size-[4.25rem] lg:text-4xl",
+  },
+  {
+    emoji: "🎨",
+    label: "Drawing board",
+    className:
+      "left-[16%] bottom-[11%] size-[3.5rem] text-3xl delay-300 group-hover:-translate-x-2 group-hover:translate-y-2 lg:size-16 lg:text-4xl",
+  },
+  {
+    emoji: "🧩",
+    label: "Puzzle",
+    className:
+      "left-[44%] top-[5%] size-[3.5rem] text-3xl delay-[380ms] group-hover:-translate-y-3 lg:size-16 lg:text-4xl",
+  },
+] as const;
+
 const HeroSection = () => {
   const { isLoading } = usePreloader();
 
@@ -134,7 +167,28 @@ const HeroSection = () => {
           )}
         </div>
         <div className="relative hidden min-h-[calc(100dvh-64px)] -translate-x-2 items-center justify-center px-8 md:flex lg:-translate-x-4 lg:px-16">
-          <div className="relative isolate flex size-[clamp(18rem,34vw,40rem)] items-center justify-center">
+          <div className="group relative isolate flex size-[clamp(18rem,34vw,40rem)] items-center justify-center">
+            <div
+              className="pointer-events-none absolute inset-0 z-20"
+              aria-hidden="true"
+            >
+              {PROFILE_EMOJIS.map((item) => (
+                <span
+                  key={item.label}
+                  className={cn(
+                    "absolute flex scale-75 items-center justify-center rounded-full border border-white/80 bg-white/90 opacity-0 shadow-xl shadow-slate-900/10 backdrop-blur-sm",
+                    "transition-all duration-500 ease-out group-hover:scale-100 group-hover:opacity-100",
+                    item.className
+                  )}
+                  style={{
+                    fontFamily:
+                      '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif',
+                  }}
+                >
+                  {item.emoji}
+                </span>
+              ))}
+            </div>
             <Image
               src="/assets/profile.jpg"
               alt={`${config.author} profile illustration`}
