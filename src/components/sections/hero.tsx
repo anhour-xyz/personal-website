@@ -23,31 +23,31 @@ const PROFILE_EMOJIS = [
     emoji: "🏎️",
     label: "Formula 1 car",
     className:
-      "right-[8%] top-[24%] size-[3.75rem] text-3xl delay-75 group-hover:translate-x-1 group-hover:-translate-y-2 lg:size-[4.25rem] lg:text-4xl",
+      "right-[8%] top-[24%] size-[4.25rem] text-4xl delay-75 group-hover:translate-x-1 group-hover:-translate-y-2 lg:size-20 lg:text-5xl",
   },
   {
     emoji: "🏂",
     label: "Snowboard",
     className:
-      "left-[8%] top-[27%] size-[3.5rem] text-3xl delay-150 group-hover:-translate-x-1 group-hover:-translate-y-2 lg:size-16 lg:text-4xl",
+      "left-[8%] top-[27%] size-16 text-4xl delay-150 group-hover:-translate-x-1 group-hover:-translate-y-2 lg:size-[4.75rem] lg:text-5xl",
   },
   {
     emoji: "📚",
     label: "Books",
     className:
-      "right-[14%] bottom-[13%] size-[3.75rem] text-3xl delay-200 group-hover:translate-x-2 group-hover:translate-y-1 lg:size-[4.25rem] lg:text-4xl",
+      "right-[14%] bottom-[13%] size-[4.25rem] text-4xl delay-200 group-hover:translate-x-2 group-hover:translate-y-1 lg:size-20 lg:text-5xl",
   },
   {
     emoji: "🎨",
     label: "Drawing board",
     className:
-      "left-[16%] bottom-[11%] size-[3.5rem] text-3xl delay-300 group-hover:-translate-x-2 group-hover:translate-y-2 lg:size-16 lg:text-4xl",
+      "left-[16%] bottom-[11%] size-16 text-4xl delay-300 group-hover:-translate-x-2 group-hover:translate-y-2 lg:size-[4.75rem] lg:text-5xl",
   },
   {
     emoji: "🧩",
     label: "Puzzle",
     className:
-      "left-[44%] top-[5%] size-[3.5rem] text-3xl delay-[380ms] group-hover:-translate-y-3 lg:size-16 lg:text-4xl",
+      "left-[44%] top-[5%] size-16 text-4xl delay-[380ms] group-hover:-translate-y-3 lg:size-[4.75rem] lg:text-5xl",
   },
 ] as const;
 
