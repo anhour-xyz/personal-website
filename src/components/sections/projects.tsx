@@ -90,11 +90,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
         sizes="(min-width: 768px) 33vw, 100vw"
       />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent" />
-      <div className="pointer-events-none absolute left-0 top-0 h-full w-1 bg-slate-950 transition-all duration-300 group-hover:w-2" />
-      <div className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-3 p-5 text-left text-white">
-        <div className="border border-white/60 bg-white/10 px-2 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-white backdrop-blur-sm">
-          {project.category}
-        </div>
+      <div className="absolute inset-x-0 bottom-0 flex flex-col items-start p-5 text-left text-white">
         <div className="flex w-full items-end justify-between gap-4">
           <div className="text-xl font-bold leading-tight">{project.title}</div>
           <ArrowUpRight className="size-5 shrink-0 opacity-70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:opacity-100" />
