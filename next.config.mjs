@@ -1,6 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "3d-portfolio-rust-mu.vercel.app",
+        pathname: "/assets/projects/**",
+      },
+    ],
+  },
   async headers() {
     return [
       {

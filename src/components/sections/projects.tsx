@@ -20,14 +20,18 @@ import SectionWrapper from "../ui/section-wrapper";
 const PROJECT_SECTIONS = [
   {
     title: "Software Development",
-    projectIds: [],
+    projectIds: [
+      "distributed-kv-store",
+      "ride-dispatch-system",
+      "event-ticketing-system",
+    ],
   },
   {
     title: "Machine Learning/Deep Learning",
     projectIds: [],
   },
   {
-    title: "Hardware & Software",
+    title: "Embedded Systems",
     projectIds: [],
   },
 ] as const;

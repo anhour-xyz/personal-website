@@ -161,6 +161,73 @@ export const PROJECT_TEMPLATE: Project = {
   ),
 };
 
-const projects: Project[] = [];
+const projects: Project[] = [
+  {
+    id: "distributed-kv-store",
+    category: "Software Development",
+    title: "Distributed KV Store",
+    src: "https://3d-portfolio-rust-mu.vercel.app/assets/projects/distributed-kv-store/distributed-kv-store-cover.png",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/distributed-kv-store-with-raft-consensus",
+    github: "https://github.com/anhour-xyz/distributed-kv-store-with-raft-consensus",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          A distributed key-value store built around the Raft consensus
+          algorithm for replicated, fault-tolerant state.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/distributed-kv-store-with-raft-consensus"
+          repo="https://github.com/anhour-xyz/distributed-kv-store-with-raft-consensus"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "ride-dispatch-system",
+    category: "Software Development",
+    title: "Ride Dispatch System",
+    src: "https://3d-portfolio-rust-mu.vercel.app/assets/projects/comfort-electric/ride-dispatch-cover.png",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/microservice-ride-dispatch-system",
+    github: "https://github.com/anhour-xyz/microservice-ride-dispatch-system",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          A microservice-based dispatch system for coordinating ride requests,
+          drivers, and trip assignments.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/microservice-ride-dispatch-system"
+          repo="https://github.com/anhour-xyz/microservice-ride-dispatch-system"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "event-ticketing-system",
+    category: "Software Development",
+    title: "Event Ticketing System",
+    src: "https://3d-portfolio-rust-mu.vercel.app/assets/projects/event-ticketing/event-ticketing-cover.png",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/event-ticketing-management-system",
+    github: "https://github.com/anhour-xyz/event-ticketing-management-system",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          An event ticketing management system for publishing events and
+          managing ticket availability and reservations.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/event-ticketing-management-system"
+          repo="https://github.com/anhour-xyz/event-ticketing-management-system"
+        />
+      </div>
+    ),
+  },
+];
 
 export default projects;

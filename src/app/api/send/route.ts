@@ -1,5 +1,4 @@
 import { EmailTemplate } from "@/components/email-template";
-import { config } from "@/data/config";
 import { Resend } from "resend";
 import { z } from "zod";
 
@@ -26,7 +25,11 @@ const Email = z.object({
 export async function POST(req: Request) {
   try {
     const resendApiKey = process.env.RESEND_API_KEY;
-    if (!resendApiKey) {
+    const contactEmail = process.env.CONTACT_EMAIL;
+    const fromEmail = process.env.RESEND_FROM_EMAIL ?? "Portfolio <onboarding@resend.dev>";
+
+    if (!resendApiKey || !contactEmail) {
+      console.error("Contact form is missing RESEND_API_KEY or CONTACT_EMAIL");
       return Response.json({ error: "Email service is not configured" }, { status: 500 });
     }
 
@@ -46,8 +49,9 @@ export async function POST(req: Request) {
 
     const resend = new Resend(resendApiKey);
     const { data: resendData, error: resendError } = await resend.emails.send({
-      from: "Porfolio <onboarding@resend.dev>",
-      to: [config.email],
+      from: fromEmail,
+      to: [contactEmail],
+      replyTo: zodData.email,
       subject: "Contact me from portfolio",
       react: EmailTemplate({
         fullName: zodData.fullName,
@@ -57,11 +61,13 @@ export async function POST(req: Request) {
     });
 
     if (resendError) {
+      console.error("Resend failed to send contact email", resendError);
       return Response.json({ error: "Failed to send email" }, { status: 500 });
     }
 
     return Response.json(resendData);
   } catch (error) {
-    return Response.json({ error }, { status: 500 });
+    console.error("Unexpected contact form error", error);
+    return Response.json({ error: "Unexpected server error" }, { status: 500 });
   }
 }
