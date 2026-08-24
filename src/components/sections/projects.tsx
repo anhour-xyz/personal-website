@@ -16,11 +16,12 @@ const PROJECT_SECTIONS = [
       "distributed-kv-store",
       "ride-dispatch-system",
       "event-ticketing-system",
+      "kubernetes-ec2-automator",
     ],
   },
   {
     title: "Machine Learning/Deep Learning",
-    projectIds: [],
+    projectIds: ["ml-dl-project"],
   },
   {
     title: "Embedded Systems",
@@ -82,17 +83,42 @@ const ProjectCard = ({ project }: { project: Project }) => {
       className="group relative block h-auto w-full max-w-[400px] overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-400 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-950 focus-visible:ring-offset-4"
       style={{ aspectRatio: "3/2" }}
     >
-      <Image
-        className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.06]"
-        src={project.src}
-        alt={project.title}
-        fill
-        sizes="(min-width: 768px) 33vw, 100vw"
-      />
+      {project.mediaType === "video" ? (
+        <video
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.06]"
+          src={project.src}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          aria-label={project.title}
+        />
+      ) : (
+        <Image
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.06]"
+          src={project.src}
+          alt={project.title}
+          fill
+          sizes="(min-width: 768px) 33vw, 100vw"
+        />
+      )}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 flex flex-col items-start p-5 text-left text-white">
         <div className="flex w-full items-end justify-between gap-4">
-          <div className="text-xl font-bold leading-tight">{project.title}</div>
+          <div>
+            <div className="text-xl font-bold leading-tight">{project.title}</div>
+            <div className="mt-2.5 flex flex-wrap gap-1.5">
+              {project.labels.map((label) => (
+                <span
+                  key={label}
+                  className="rounded-[4px] border border-white/35 bg-slate-950/45 px-2 py-1 text-[10px] font-semibold uppercase leading-none tracking-[0.12em] text-white/95 backdrop-blur-sm"
+                >
+                  {label}
+                </span>
+              ))}
+            </div>
+          </div>
           <ArrowUpRight className="size-5 shrink-0 opacity-70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:opacity-100" />
         </div>
       </div>

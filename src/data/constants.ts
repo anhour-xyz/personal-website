@@ -14,6 +14,7 @@ export enum SkillNames {
   LINUX = "linux",
   DOCKER = "docker",
   AWS = "aws",
+  KUBERNETES = "kubernetes",
   MONGODB = "mongodb",
   POSTGRES = "postgres",
   MYSQL = "mysql",
@@ -175,6 +176,15 @@ export const SKILLS: Record<SkillNames, Skill> = {
     backgroundColor: "#f08a00",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
   },
+  [SkillNames.KUBERNETES]: {
+    id: 29,
+    name: "kubernetes",
+    label: "Kubernetes",
+    shortDescription: "Container orchestration, deployment, and cluster operations.",
+    color: "#326ce5",
+    backgroundColor: "#7fb3f4",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
+  },
   [SkillNames.MONGODB]: {
     id: 16,
     name: "mongodb",
@@ -319,7 +329,12 @@ export const SKILL_CATEGORIES = [
   },
   {
     title: "Infrastructure & Devops",
-    skills: [SkillNames.LINUX, SkillNames.DOCKER, SkillNames.AWS],
+    skills: [
+      SkillNames.LINUX,
+      SkillNames.DOCKER,
+      SkillNames.AWS,
+      SkillNames.KUBERNETES,
+    ],
   },
   {
     title: "Databases",
@@ -360,49 +375,3 @@ export type Experience = {
   description: string[];
   skills: SkillNames[];
 };
-
-export const EXPERIENCE: Experience[] = [
-  {
-    id: 1,
-    startDate: "Jun 2026",
-    endDate: "Present",
-    title: "Full Stack Developer",
-    company: "OmniNexus Sdn Bhd",
-    description: [
-      "Built a custom image editor from scratch, cutting $4.8k/year in SaaS costs.",
-      "Architected async job queues processing 1k+ AI tasks daily with bulletproof reliability.",
-      "Optimized media delivery pipeline, slashing asset load times by 40%.",
-      "Shipped high-impact features end-to-end from requirements to production.",
-    ],
-    skills: [
-      SkillNames.PYTHON,
-      SkillNames.NODEJS,
-      SkillNames.FASTAPI,
-      SkillNames.POSTGRES,
-      SkillNames.MONGODB,
-      SkillNames.DOCKER,
-      SkillNames.AWS,
-    ],
-  },
-  {
-    id: 2,
-    startDate: "Jun 2025",
-    endDate: "Sep 2025",
-    title: "Freelance Full Stack Developer",
-    company: "Self-employed",
-    description: [
-      "Transformed chaotic Excel sheets into polished internal tools for various clients.",
-      "Shipped dashboards and custom CMS platforms tailored to each client's workflow.",
-      "Automated repetitive processes, improving efficiency and reducing human error.",
-      "Focused on clean, maintainable code and interfaces that users actually enjoy.",
-    ],
-    skills: [
-      SkillNames.JAVA,
-      SkillNames.SPRING,
-      SkillNames.NODEJS,
-      SkillNames.POSTGRES,
-      SkillNames.MONGODB,
-      SkillNames.DOCKER,
-    ],
-  },
-];

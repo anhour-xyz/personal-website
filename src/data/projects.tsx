@@ -113,7 +113,9 @@ export type Project = {
   id: string;
   category: string;
   title: string;
+  labels: string[];
   src: string;
+  mediaType?: "image" | "video";
   screenshots: string[];
   skills: { frontend: Skill[]; backend: Skill[] };
   content: ReactNode;
@@ -125,6 +127,7 @@ export const PROJECT_TEMPLATE: Project = {
   id: "new-project-id",
   category: "Project category",
   title: "New Project Title",
+  labels: ["Project Type"],
   src: "/assets/projects/new-project/landing.png",
   screenshots: ["landing.png"],
   live: "https://example.com",
@@ -166,6 +169,7 @@ const projects: Project[] = [
     id: "distributed-kv-store",
     category: "Software Development",
     title: "Distributed KV Store",
+    labels: ["Cloud", "Distributed Systems"],
     src: "/assets/projects/distributed-kv-store/cover.png",
     screenshots: [],
     live: "https://github.com/anhour-xyz/distributed-kv-store-with-raft-consensus",
@@ -188,6 +192,7 @@ const projects: Project[] = [
     id: "ride-dispatch-system",
     category: "Software Development",
     title: "Ride Dispatch System",
+    labels: ["Backend Service", "Frontend"],
     src: "/assets/projects/ride-dispatch/cover.png",
     screenshots: [],
     live: "https://github.com/anhour-xyz/microservice-ride-dispatch-system",
@@ -210,6 +215,7 @@ const projects: Project[] = [
     id: "event-ticketing-system",
     category: "Software Development",
     title: "Event Ticketing System",
+    labels: ["Backend Service", "Frontend"],
     src: "/assets/projects/event-ticketing/cover.png",
     screenshots: [],
     live: "https://github.com/anhour-xyz/event-ticketing-management-system",
@@ -224,6 +230,52 @@ const projects: Project[] = [
         <ProjectsLinks
           live="https://github.com/anhour-xyz/event-ticketing-management-system"
           repo="https://github.com/anhour-xyz/event-ticketing-management-system"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "kubernetes-ec2-automator",
+    category: "Software Development",
+    title: "Kubernetes EC2 Automator",
+    labels: ["Cloud", "DevOps"],
+    src: "/assets/projects/kubernetes-ec2-automator/cover.png",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/kubernetes-ec2-automator",
+    github: "https://github.com/anhour-xyz/kubernetes-ec2-automator",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          An automation project for running Kubernetes infrastructure on Amazon
+          EC2.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/kubernetes-ec2-automator"
+          repo="https://github.com/anhour-xyz/kubernetes-ec2-automator"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "ml-dl-project",
+    category: "Machine Learning/Deep Learning",
+    title: "Vehicle Detection and Tracking",
+    labels: ["Computer Vision", "MOT"],
+    src: "/assets/projects/ml-dl-project/cover.mov",
+    mediaType: "video",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/vehicle-detection-tracking",
+    github: "https://github.com/anhour-xyz/vehicle-detection-tracking",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          A computer vision project for detecting and tracking multiple vehicles.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/vehicle-detection-tracking"
+          repo="https://github.com/anhour-xyz/vehicle-detection-tracking"
         />
       </div>
     ),

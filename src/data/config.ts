@@ -1,9 +1,5 @@
 const config = {
   title: "Xinyi Zhou",
-  description: {
-    short: "Portfolio of Xinyi Zhou, software engineer and machine learning engineer.",
-    long: "Xinyi Zhou's portfolio featuring software engineering, machine learning, systems, and hardware-software integration work.",
-  },
   
   keywords: [
     "Xinyi",
