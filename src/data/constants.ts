@@ -375,3 +375,5 @@ export type Experience = {
   description: string[];
   skills: SkillNames[];
 };
+
+export const EXPERIENCE: Experience[] = [];
