@@ -16,7 +16,6 @@ const Header = ({ loader }: HeaderProps) => {
   const navigation = [
     { label: "About", href: "/#about" },
     { label: "Skills", href: "/#skills" },
-    // { label: "Experience", href: "/#experience" },
     { label: "Projects", href: "/#projects" },
     { label: "Contact", href: "/#contact" },
   ];
@@ -38,13 +37,7 @@ const Header = ({ loader }: HeaderProps) => {
         duration: 0.8,
       }}
     >
-      {/* <div
-        className="absolute inset-0 "
-        style={{
-          mask: "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 12.5%)",
-        }}
-      >
-      </div> */}
+
       <div className={cn(styles.bar, "flex items-center justify-between")}>
         <Link
           href="/"

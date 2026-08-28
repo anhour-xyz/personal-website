@@ -19,7 +19,7 @@ const AboutSection = () => {
 
         <div className="mx-auto max-w-3xl space-y-8 text-center">
           <p className="text-sm font-medium leading-6 text-slate-700 md:text-base md:leading-7">
-            Hello! I'm Xinyi, a software engineer passionate about backend engineering, systems infrastructure, machine learning, and hardware-software integration. I'm a curious problem solver who enjoys exploring new technologies and building reliable software systems that can scale to production and solve real-world problems.</p>
+            Hello! I'm Xinyi, a software engineer passionate about backend engineering, systems infrastructure, machine learning, and hardware-software integration. I'm a curious problem solver who enjoys exploring new technologies and building software systems that can scale to production and solve real-world problems.</p>
 
           <div className="flex flex-col items-center gap-3">
             {ABOUT_FOCUS_AREAS.map((row, index) => (

@@ -11,6 +11,7 @@ import {
 import ContactForm from "../ContactForm";
 import { config } from "@/data/config";
 import SectionWrapper from "../ui/section-wrapper";
+import contactImage from "../../../public/assets/image.jpg";
 
 const ContactSection = () => {
   return (
@@ -39,7 +40,7 @@ const ContactSection = () => {
         <div className="mt-4 hidden md:mt-20 md:flex md:items-center md:justify-center">
           <div className="relative h-[360px] w-full max-w-[460px] overflow-hidden rounded-md border border-slate-200 bg-slate-100 shadow-sm">
             <Image
-              src="/assets/image.jpg"
+              src={contactImage}
               alt="Snow-covered mountain landscape"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"

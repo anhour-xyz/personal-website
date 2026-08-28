@@ -238,7 +238,7 @@ const projects: Project[] = [
     id: "kubernetes-ec2-automator",
     category: "Software Development",
     title: "Kubernetes EC2 Automator",
-    labels: ["Cloud", "DevOps"],
+    labels: ["Cloud", "DevOps", "Prometheus"],
     src: "/assets/projects/kubernetes-ec2-automator/cover.png",
     screenshots: [],
     live: "https://github.com/anhour-xyz/kubernetes-ec2-automator",
