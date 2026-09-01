@@ -260,22 +260,45 @@ const projects: Project[] = [
   {
     id: "ml-dl-project",
     category: "Machine Learning/Deep Learning",
-    title: "Vehicle Detection and Tracking",
-    labels: ["Computer Vision", "MOT"],
-    src: "/assets/projects/ml-dl-project/cover.mov",
+    title: "Machine Learning",
+    labels: ["Supervised Learning", "Unsupervised Learning"],
+    src: "/assets/projects/machine-learning/image.png",
     mediaType: "video",
     screenshots: [],
-    live: "https://github.com/anhour-xyz/vehicle-detection-tracking",
-    github: "https://github.com/anhour-xyz/vehicle-detection-tracking",
+    live: "https://github.com/anhour-xyz/machine-learning",
+    github: "https://github.com/anhour-xyz/machine-learning",
     skills: { frontend: [], backend: [] },
     content: (
       <div>
         <TypographyP className="font-mono">
-          A computer vision project for detecting and tracking multiple vehicles.
+          A machine learning project for supervised and unsupervised learning tasks.
         </TypographyP>
         <ProjectsLinks
-          live="https://github.com/anhour-xyz/vehicle-detection-tracking"
-          repo="https://github.com/anhour-xyz/vehicle-detection-tracking"
+          live="https://github.com/anhour-xyz/machine-learning"
+          repo="https://github.com/anhour-xyz/machine-learning"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "ml-dl-project",
+    category: "Machine Learning/Deep Learning",
+    title: "Deep Learning",
+    labels: ["Computer Vision", "Neural Networks"],
+    src: "/assets/projects/ml-dl-project/cover.mov",
+    mediaType: "video",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/deep-learning",
+    github: "https://github.com/anhour-xyz/deep-learning",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          A deep learning project for neural networks and computer vision tasks.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/deep-learning"
+          repo="https://github.com/anhour-xyz/deep-learning"
         />
       </div>
     ),
