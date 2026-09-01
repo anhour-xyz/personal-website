@@ -285,7 +285,7 @@ const projects: Project[] = [
     category: "Machine Learning/Deep Learning",
     title: "Deep Learning",
     labels: ["Neural Networks", "Transformer"],
-    src: "/assets/projects/deep-learning/neural.png",
+    src: "/assets/projects/deep-learning/image.png",
     mediaType: "image",
     screenshots: [],
     live: "https://github.com/anhour-xyz/deep-learning",
