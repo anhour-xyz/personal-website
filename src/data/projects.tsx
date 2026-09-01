@@ -311,8 +311,8 @@ const projects: Project[] = [
     src: "/assets/projects/ml-dl-project/cover.mov",
     mediaType: "video",
     screenshots: [],
-    live: "https://github.com/anhour-xyz/computer-vision",
-    github: "https://github.com/anhour-xyz/computer-vision",
+    live: "https://github.com/anhour-xyz/vehicle-detection-tracking",
+    github: "https://github.com/anhour-xyz/vehicle-detection-tracking",
     skills: { frontend: [], backend: [] },
     content: (
       <div>
@@ -320,8 +320,8 @@ const projects: Project[] = [
           A computer vision project for detecting and tracking multiple vehicles.
         </TypographyP>
         <ProjectsLinks
-          live="https://github.com/anhour-xyz/computer-vision"
-          repo="https://github.com/anhour-xyz/computer-vision"
+          live="https://github.com/anhour-xyz/vehicle-detection-tracking"
+          repo="https://github.com/anhour-xyz/vehicle-detection-tracking"
         />
       </div>
     ),
