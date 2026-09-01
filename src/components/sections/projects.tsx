@@ -21,10 +21,10 @@ const PROJECT_SECTIONS = [
   },
   {
     title: "Machine Learning/Deep Learning",
-    projectIds: ["ml-dl-project"],
+    projectIds: ["machine-learning", "deep-learning"],
   },
   {
-    title: "Embedded Systems",
+    title: "Hardware Development",
     projectIds: [],
   },
 ] as const;

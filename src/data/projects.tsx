@@ -258,12 +258,12 @@ const projects: Project[] = [
     ),
   },
   {
-    id: "ml-dl-project",
+    id: "machine-learning",
     category: "Machine Learning/Deep Learning",
     title: "Machine Learning",
-    labels: ["Supervised Learning", "Unsupervised Learning"],
+    labels: ["Supervised", "Unsupervised"],
     src: "/assets/projects/machine-learning/image.png",
-    mediaType: "video",
+    mediaType: "image",
     screenshots: [],
     live: "https://github.com/anhour-xyz/machine-learning",
     github: "https://github.com/anhour-xyz/machine-learning",
@@ -281,7 +281,7 @@ const projects: Project[] = [
     ),
   },
   {
-    id: "ml-dl-project",
+    id: "deep-learning",
     category: "Machine Learning/Deep Learning",
     title: "Deep Learning",
     labels: ["Computer Vision", "Neural Networks"],
@@ -294,7 +294,7 @@ const projects: Project[] = [
     content: (
       <div>
         <TypographyP className="font-mono">
-          A deep learning project for neural networks and computer vision tasks.
+          A computer vision project for detecting and tracking multiple vehicles.
         </TypographyP>
         <ProjectsLinks
           live="https://github.com/anhour-xyz/deep-learning"
