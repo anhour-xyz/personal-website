@@ -284,9 +284,9 @@ const projects: Project[] = [
     id: "deep-learning",
     category: "Machine Learning/Deep Learning",
     title: "Deep Learning",
-    labels: ["Computer Vision", "Neural Networks"],
-    src: "/assets/projects/ml-dl-project/cover.mov",
-    mediaType: "video",
+    labels: ["Neural Networks", "Neural Networks"],
+    src: "/assets/projects/deep-learning/neural.png",
+    mediaType: "image",
     screenshots: [],
     live: "https://github.com/anhour-xyz/deep-learning",
     github: "https://github.com/anhour-xyz/deep-learning",
@@ -294,11 +294,34 @@ const projects: Project[] = [
     content: (
       <div>
         <TypographyP className="font-mono">
-          A computer vision project for detecting and tracking multiple vehicles.
+          A deep learning project for training and evaluating neural networks.
         </TypographyP>
         <ProjectsLinks
           live="https://github.com/anhour-xyz/deep-learning"
           repo="https://github.com/anhour-xyz/deep-learning"
+        />
+      </div>
+    ),
+  },
+  {
+    id: "computer-vision",
+    category: "Machine Learning/Deep Learning",
+    title: "Computer Vision",
+    labels: ["Detection", "Tracking"],
+    src: "/assets/projects/ml-dl-project/cover.mov",
+    mediaType: "video",
+    screenshots: [],
+    live: "https://github.com/anhour-xyz/computer-vision",
+    github: "https://github.com/anhour-xyz/computer-vision",
+    skills: { frontend: [], backend: [] },
+    content: (
+      <div>
+        <TypographyP className="font-mono">
+          A computer vision project for detecting and tracking multiple vehicles.
+        </TypographyP>
+        <ProjectsLinks
+          live="https://github.com/anhour-xyz/computer-vision"
+          repo="https://github.com/anhour-xyz/computer-vision"
         />
       </div>
     ),

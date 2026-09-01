@@ -21,7 +21,7 @@ const PROJECT_SECTIONS = [
   },
   {
     title: "Machine Learning/Deep Learning",
-    projectIds: ["machine-learning", "deep-learning"],
+    projectIds: ["machine-learning", "deep-learning", "computer-vision"],
   },
   {
     title: "Hardware Development",
