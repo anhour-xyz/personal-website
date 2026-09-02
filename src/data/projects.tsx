@@ -280,29 +280,7 @@ const projects: Project[] = [
       </div>
     ),
   },
-  {
-    id: "deep-learning",
-    category: "Machine Learning/Deep Learning",
-    title: "Deep Learning",
-    labels: ["Neural Networks", "Transformer"],
-    src: "/assets/projects/deep-learning/image.png",
-    mediaType: "image",
-    screenshots: [],
-    live: "https://github.com/anhour-xyz/deep-learning",
-    github: "https://github.com/anhour-xyz/deep-learning",
-    skills: { frontend: [], backend: [] },
-    content: (
-      <div>
-        <TypographyP className="font-mono">
-          A deep learning project for training and evaluating neural networks.
-        </TypographyP>
-        <ProjectsLinks
-          live="https://github.com/anhour-xyz/deep-learning"
-          repo="https://github.com/anhour-xyz/deep-learning"
-        />
-      </div>
-    ),
-  },
+
   {
     id: "computer-vision",
     category: "Machine Learning/Deep Learning",
